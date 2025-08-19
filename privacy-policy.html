@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%23C5A46D%22 rx=%2220%22/><text x=%2250%22 y=%2275%22 font-size=%2260%22 fill=%22white%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-weight=%22bold%22>E</text></svg>">
+  <title>Privacy Policy - Evouch Lite</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap');
+    
+    :root {
+      --background: #FAF9F6;
+      --text-dark: #ffffff;
+      --text-body: #f8f8f8;
+      --text-muted: rgba(255, 255, 255, 0.8);
+      --accent: #C5A46D;
+      --accent-hover: #b08f57;
+      --overlay-opacity: 0.25;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      background-image: 
+        linear-gradient(rgba(0, 0, 0, var(--overlay-opacity)), rgba(0, 0, 0, var(--overlay-opacity))),
+        url('./img/back2.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      color: var(--text-body);
+      min-height: 100vh;
+    }
+
+    .container {
+      min-height: 100vh;
+      padding: 2rem;
+      backdrop-filter: blur(2px);
+    }
+
+    .content {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 3rem 2.5rem;
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(20px) saturate(180%);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      box-shadow: 
+        0 32px 64px rgba(0, 0, 0, 0.15),
+        0 0 0 1px rgba(255, 255, 255, 0.05),
+        inset 0 1px 0 rgba(255, 255, 255, 0.1);
+      animation: slideUp 1s ease-out;
+    }
+
+    @keyframes slideUp {
+      from {
+        opacity: 0;
+        transform: translateY(50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 3rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+      margin-bottom: 2rem;
+      transition: color 0.3s ease;
+    }
+
+    .back-link:hover {
+      color: var(--accent-hover);
+    }
+
+    .back-icon {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+
+    h1 {
+      color: var(--text-dark);
+      font-size: clamp(2.5rem, 5vw, 3.5rem);
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      text-shadow: 2px 4px 8px rgba(0, 0, 0, 0.3);
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .last-updated {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      font-style: italic;
+    }
+
+    h2 {
+      color: var(--text-dark);
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin: 2.5rem 0 1rem;
+      text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.2);
+    }
+
+    h3 {
+      color: var(--accent);
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin: 2rem 0 0.8rem;
+    }
+
+    p, li {
+      line-height: 1.7;
+      margin-bottom: 1rem;
+      color: var(--text-body);
+      text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    ul {
+      padding-left: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    li {
+      margin-bottom: 0.5rem;
+    }
+
+    strong {
+      color: var(--text-dark);
+      font-weight: 600;
+    }
+
+    .section {
+      margin-bottom: 2.5rem;
+    }
+
+    .highlight-box {
+      background: rgba(197, 164, 109, 0.1);
+      border: 1px solid rgba(197, 164, 109, 0.3);
+      padding: 1.5rem;
+      border-radius: 16px;
+      margin: 1.5rem 0;
+    }
+
+    .highlight-box p {
+      margin-bottom: 0.5rem;
+    }
+
+    .contact-info {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 1.5rem;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      margin-top: 2rem;
+    }
+
+    .contact-info p {
+      margin-bottom: 0.5rem;
+    }
+
+    .contact-info a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .contact-info a:hover {
+      color: var(--accent-hover);
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 1rem;
+      }
+
+      .content {
+        padding: 2rem 1.5rem;
+        border-radius: 20px;
+      }
+
+      h1 {
+        font-size: clamp(2rem, 8vw, 2.8rem);
+      }
+
+      h2 {
+        font-size: 1.3rem;
+      }
+
+      h3 {
+        font-size: 1.1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="content">
+      <a href="/" class="back-link">
+        <svg class="back-icon" viewBox="0 0 24 24">
+          <path d="M19 12H5m7-7l-7 7 7 7"/>
+        </svg>
+        Back to Home
+      </a>
+
+      <div class="header">
+        <h1>Privacy Policy</h1>
+        <div class="last-updated">Last updated: January 2025</div>
+      </div>
+
+      <div class="section">
+        <h2>1. Introduction</h2>
+        <p>At <strong>Evouch Lite</strong>, we respect your privacy and are committed to protecting your personal information. This Privacy Policy explains how we collect, use, store, and share your information when you use our digital event management platform.</p>
+        
+        <div class="highlight-box">
+          <p><strong>Key Promise:</strong> We only collect information necessary to provide our service and never sell your personal data to third parties.</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>2. Information We Collect</h2>
+        
+        <h3>Account Information</h3>
+        <p>When you create an account, we collect:</p>
+        <ul>
+          <li>Name and email address</li>
+          <li>Profile information you choose to provide</li>
+          <li>Authentication credentials</li>
+        </ul>
+
+        <h3>Event Data</h3>
+        <p>When you create events, we collect:</p>
+        <ul>
+          <li>Event details (title, description, date, time, venue)</li>
+          <li>Guest information (names, email addresses, RSVP responses)</li>
+          <li>Images or files you upload for your events</li>
+        </ul>
+
+        <h3>Usage Information</h3>
+        <p>We automatically collect certain information about how you use our service:</p>
+        <ul>
+          <li>Device information (browser type, operating system)</li>
+          <li>IP address and general location information</li>
+          <li>Usage patterns and feature interactions</li>
+          <li>QR code generation and scanning activities</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>3. How We Use Your Information</h2>
+        <p>We use your information to:</p>
+        <ul>
+          <li><strong>Provide Core Services:</strong> Create events, manage RSVPs, generate QR codes, and track attendance</li>
+          <li><strong>Communication:</strong> Send event notifications, RSVP confirmations, and service updates</li>
+          <li><strong>Improve Our Service:</strong> Analyze usage patterns to enhance functionality and user experience</li>
+          <li><strong>Security:</strong> Protect against fraud, abuse, and unauthorized access</li>
+          <li><strong>Legal Compliance:</strong> Meet legal obligations and respond to lawful requests</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>4. Information Sharing</h2>
+        
+        <h3>Event Participants</h3>
+        <p>When you create an event, certain information is shared with invited guests:</p>
+        <ul>
+          <li>Event details and your name as the organizer</li>
+          <li>Guest lists may be visible to other attendees (you can control this setting)</li>
+        </ul>
+
+        <h3>Service Providers</h3>
+        <p>We may share information with trusted third-party service providers who help us operate Evouch Lite, including:</p>
+        <ul>
+          <li>Cloud hosting and storage services</li>
+          <li>Email delivery services</li>
+          <li>Analytics and security services</li>
+        </ul>
+
+        <h3>Legal Requirements</h3>
+        <p>We may disclose information when required by law or to protect our rights and the safety of our users.</p>
+
+        <div class="highlight-box">
+          <p><strong>We Never:</strong> Sell your personal information to advertisers or data brokers.</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>5. Data Security</h2>
+        <p>We implement appropriate technical and organizational measures to protect your information:</p>
+        <ul>
+          <li>Encryption of data in transit and at rest</li>
+          <li>Regular security assessments and updates</li>
+          <li>Access controls and authentication requirements</li>
+          <li>Secure QR code generation and validation</li>
+        </ul>
+        <p>While we take security seriously, no system is 100% secure. We encourage you to use strong passwords and keep your account credentials confidential.</p>
+      </div>
+
+      <div class="section">
+        <h2>6. Data Retention</h2>
+        <p>We retain your information for as long as necessary to provide our services and fulfill the purposes outlined in this policy:</p>
+        <ul>
+          <li><strong>Account Data:</strong> Until you delete your account</li>
+          <li><strong>Event Data:</strong> For the duration of the event plus a reasonable period afterward for organizer reference</li>
+          <li><strong>Usage Data:</strong> Typically 12-24 months for analytics purposes</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>7. Your Rights and Choices</h2>
+        <p>You have several rights regarding your personal information:</p>
+        
+        <h3>Access and Portability</h3>
+        <p>You can access and export your data through your account settings or by contacting us.</p>
+
+        <h3>Correction and Updates</h3>
+        <p>You can update your account information and event details at any time through our platform.</p>
+
+        <h3>Deletion</h3>
+        <p>You can delete your account and associated data. Some information may be retained for legal or legitimate business purposes.</p>
+
+        <h3>Communication Preferences</h3>
+        <p>You can control what notifications you receive through your account settings.</p>
+      </div>
+
+      <div class="section">
+        <h2>8. Cookies and Tracking</h2>
+        <p>We use cookies and similar technologies to:</p>
+        <ul>
+          <li>Maintain your login session</li>
+          <li>Remember your preferences</li>
+          <li>Analyze service usage and performance</li>
+          <li>Prevent fraud and abuse</li>
+        </ul>
+        <p>You can control cookie settings through your browser, but some features may not work properly if cookies are disabled.</p>
+      </div>
+
+      <div class="section">
+        <h2>9. Children's Privacy</h2>
+        <p>Evouch Lite is not intended for children under 13. We do not knowingly collect personal information from children under 13. If we learn that we have collected such information, we will take steps to delete it promptly.</p>
+      </div>
+
+      <div class="section">
+        <h2>10. International Data Transfers</h2>
+        <p>Your information may be transferred to and processed in countries other than your own. We ensure appropriate safeguards are in place to protect your information in accordance with this Privacy Policy.</p>
+      </div>
+
+      <div class="section">
+        <h2>11. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time. We will notify you of significant changes via email or through our service. Your continued use after such changes constitutes acceptance of the updated policy.</p>
+      </div>
+
+      <div class="contact-info">
+        <h3>Contact Us</h3>
+        <p>If you have questions about this Privacy Policy or how we handle your information:</p>
+        <p><strong>Email:</strong> <a href="mailto:privacy@evouchlite.com">privacy@evouchlite.com</a></p>
+        <p><strong>Support:</strong> <a href="mailto:support@evouchlite.com">support@evouchlite.com</a></p>
+        <p><strong>Website:</strong> <a href="/">evouchlite.com</a></p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

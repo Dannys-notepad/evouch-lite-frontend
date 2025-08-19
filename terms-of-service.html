@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%23C5A46D%22 rx=%2220%22/><text x=%2250%22 y=%2275%22 font-size=%2260%22 fill=%22white%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-weight=%22bold%22>E</text></svg>">
+  <title>Terms of Service - Evouch Lite</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap');
+    
+    :root {
+      --background: #FAF9F6;
+      --text-dark: #ffffff;
+      --text-body: #f8f8f8;
+      --text-muted: rgba(255, 255, 255, 0.8);
+      --accent: #C5A46D;
+      --accent-hover: #b08f57;
+      --overlay-opacity: 0.25;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      background-image: 
+        linear-gradient(rgba(0, 0, 0, var(--overlay-opacity)), rgba(0, 0, 0, var(--overlay-opacity))),
+        url('./img/back2.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      color: var(--text-body);
+      min-height: 100vh;
+    }
+
+    .container {
+      min-height: 100vh;
+      padding: 2rem;
+      backdrop-filter: blur(2px);
+    }
+
+    .content {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 3rem 2.5rem;
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(20px) saturate(180%);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      box-shadow: 
+        0 32px 64px rgba(0, 0, 0, 0.15),
+        0 0 0 1px rgba(255, 255, 255, 0.05),
+        inset 0 1px 0 rgba(255, 255, 255, 0.1);
+      animation: slideUp 1s ease-out;
+    }
+
+    @keyframes slideUp {
+      from {
+        opacity: 0;
+        transform: translateY(50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 3rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+      margin-bottom: 2rem;
+      transition: color 0.3s ease;
+    }
+
+    .back-link:hover {
+      color: var(--accent-hover);
+    }
+
+    .back-icon {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+
+    h1 {
+      color: var(--text-dark);
+      font-size: clamp(2.5rem, 5vw, 3.5rem);
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      text-shadow: 2px 4px 8px rgba(0, 0, 0, 0.3);
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .last-updated {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      font-style: italic;
+    }
+
+    h2 {
+      color: var(--text-dark);
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin: 2.5rem 0 1rem;
+      text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.2);
+    }
+
+    h3 {
+      color: var(--accent);
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin: 2rem 0 0.8rem;
+    }
+
+    p, li {
+      line-height: 1.7;
+      margin-bottom: 1rem;
+      color: var(--text-body);
+      text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    ul {
+      padding-left: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    li {
+      margin-bottom: 0.5rem;
+    }
+
+    strong {
+      color: var(--text-dark);
+      font-weight: 600;
+    }
+
+    .section {
+      margin-bottom: 2.5rem;
+    }
+
+    .contact-info {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 1.5rem;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      margin-top: 2rem;
+    }
+
+    .contact-info p {
+      margin-bottom: 0.5rem;
+    }
+
+    .contact-info a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .contact-info a:hover {
+      color: var(--accent-hover);
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 1rem;
+      }
+
+      .content {
+        padding: 2rem 1.5rem;
+        border-radius: 20px;
+      }
+
+      h1 {
+        font-size: clamp(2rem, 8vw, 2.8rem);
+      }
+
+      h2 {
+        font-size: 1.3rem;
+      }
+
+      h3 {
+        font-size: 1.1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="content">
+      <a href="/" class="back-link">
+        <svg class="back-icon" viewBox="0 0 24 24">
+          <path d="M19 12H5m7-7l-7 7 7 7"/>
+        </svg>
+        Back to Home
+      </a>
+
+      <div class="header">
+        <h1>Terms of Service</h1>
+        <div class="last-updated">Last updated: January 2025</div>
+      </div>
+
+      <div class="section">
+        <h2>1. Introduction</h2>
+        <p>Welcome to <strong>Evouch Lite</strong>! These Terms of Service ("Terms") govern your use of our digital event management platform. By accessing or using our service, you agree to be bound by these Terms.</p>
+        <p>Evouch Lite is a lightweight platform designed to simplify event creation, invitation management, RSVP tracking, and guest check-in through QR codes.</p>
+      </div>
+
+      <div class="section">
+        <h2>2. Service Description</h2>
+        <p>Evouch Lite provides the following core services:</p>
+        <ul>
+          <li><strong>Digital Invitations:</strong> Create and share event invitations with unique links</li>
+          <li><strong>RSVP Management:</strong> Real-time guest response tracking</li>
+          <li><strong>QR Code Entry Passes:</strong> Secure event check-in system</li>
+          <li><strong>Attendance Tracking:</strong> Monitor event participation</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>3. User Accounts and Responsibilities</h2>
+        
+        <h3>Account Creation</h3>
+        <p>To use our service, you must create an account and provide accurate information. You are responsible for maintaining the confidentiality of your account credentials.</p>
+        
+        <h3>Acceptable Use</h3>
+        <p>You agree to use Evouch Lite only for lawful purposes and in accordance with these Terms. You will not:</p>
+        <ul>
+          <li>Create events for illegal activities or purposes that violate applicable laws</li>
+          <li>Share false, misleading, or fraudulent event information</li>
+          <li>Harass, abuse, or harm other users</li>
+          <li>Attempt to gain unauthorized access to our systems</li>
+          <li>Use the service to send spam or unsolicited communications</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>4. Event Content and Data</h2>
+        
+        <h3>Your Content</h3>
+        <p>You retain ownership of all content you create on Evouch Lite, including event details, descriptions, and images. By using our service, you grant us a limited license to display, process, and transmit your content as necessary to provide our services.</p>
+        
+        <h3>Content Responsibility</h3>
+        <p>You are solely responsible for the content of your events and ensuring all information is accurate, legal, and appropriate. We reserve the right to remove content that violates these Terms or applicable law.</p>
+      </div>
+
+      <div class="section">
+        <h2>5. Privacy and Data Protection</h2>
+        <p>Your privacy is important to us. Our collection and use of personal information is governed by our <a href="/privacy" style="color: var(--accent);">Privacy Policy</a>, which is incorporated into these Terms by reference.</p>
+      </div>
+
+      <div class="section">
+        <h2>6. QR Codes and Security</h2>
+        <p>Evouch Lite generates unique QR codes for confirmed guests. These codes serve as digital entry passes and should be treated as confidential access credentials. We are not responsible for unauthorized use of QR codes that are shared inappropriately.</p>
+      </div>
+
+      <div class="section">
+        <h2>7. Service Availability</h2>
+        <p>While we strive to maintain high service availability, we do not guarantee uninterrupted access to Evouch Lite. We may temporarily suspend service for maintenance, updates, or due to circumstances beyond our control.</p>
+      </div>
+
+      <div class="section">
+        <h2>8. Limitation of Liability</h2>
+        <p>To the maximum extent permitted by law, Evouch Lite and its operators shall not be liable for any indirect, incidental, special, or consequential damages arising from your use of our service. Our total liability shall not exceed the amount paid by you for the service in the past 12 months.</p>
+      </div>
+
+      <div class="section">
+        <h2>9. Termination</h2>
+        <p>Either party may terminate these Terms at any time. We may suspend or terminate your account if you violate these Terms. Upon termination, your right to use the service ceases immediately.</p>
+      </div>
+
+      <div class="section">
+        <h2>10. Changes to Terms</h2>
+        <p>We may modify these Terms from time to time. We will notify you of significant changes via email or through our service. Your continued use after such modifications constitutes acceptance of the updated Terms.</p>
+      </div>
+
+      <div class="section">
+        <h2>11. Governing Law</h2>
+        <p>These Terms are governed by applicable local laws. Any disputes will be resolved through appropriate legal channels in the jurisdiction where Evouch Lite operates.</p>
+      </div>
+
+      <div class="contact-info">
+        <h3>Contact Information</h3>
+        <p>If you have questions about these Terms of Service, please contact us:</p>
+        <p><strong>Email:</strong> <a href="mailto:support@evouchlite.com">support@evouchlite.com</a></p>
+        <p><strong>Website:</strong> <a href="/">evouchlite.com</a></p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
